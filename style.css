@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    flex-direction: column;
+    text-align: center;
+}
+
+#banner {
+    width: 100%;
+    animation: 2s appear linear;
+}
+
+#pictures {
+    animation: 2s appear2 linear;
+    width: 400px;
+}
+
+#picture1 {
+    margin: 50px;
+    gap: 50px;
+    display: flex;
+    font-size: 25px;
+    flex-direction: row;
+}
+
+@keyframes appear {
+    0%{opacity: 0%;}
+    100%{opacity: 100%;}
+}
+
+@keyframes appear2 {
+    0%{opacity: 0%;}
+    25%{opacity: 0%;}
+    100%{opacity: 100%;}
+}
